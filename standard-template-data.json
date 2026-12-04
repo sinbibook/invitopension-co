@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.16.0",
-    "generatedAt": "2026-12-04T07:29:38.441384780Z",
+    "version": "1.17.0",
+    "generatedAt": "2026-12-04T07:35:52.048142452Z",
     "templateType": "trip_l",
     "propertyId": "c24dca73-d61e-49e5-ad79-0ea6776817e4",
     "homepageId": "01a0a921-e4e8-7797-8923-67f4879d2476"
@@ -78,17 +78,25 @@
         "displayOrder": 0,
         "images": [
           {
-            "id": "01a23fed-d01c-7215-8494-1de28dcade06",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a19ba2-8952-7a3f-8392-253a8f471883/main/1796368879342-c8muph4y0q.jpg",
+            "id": "01a23fed-d054-75e5-b25d-8c277b104809",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a19ba2-8952-7a3f-8392-253a8f471883/main/1796368879341-f9661eiyax.jpg",
             "sortOrder": 0,
             "description": "",
             "isSelected": true,
             "blockId": null
           },
           {
-            "id": "01a23fed-d054-75e5-b25d-8c277b104809",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a19ba2-8952-7a3f-8392-253a8f471883/main/1796368879341-f9661eiyax.jpg",
+            "id": "01a23fed-d01c-7215-8494-1de28dcade06",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a19ba2-8952-7a3f-8392-253a8f471883/main/1796368879342-c8muph4y0q.jpg",
             "sortOrder": 1,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a23ffa-f876-7cb4-b6d6-eee020f262ba",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a19ba2-8952-7a3f-8392-253a8f471883/main/1796369741515-wrimr4254e.jpg",
+            "sortOrder": 2,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -96,15 +104,15 @@
           {
             "id": "01a23fed-d0e3-7503-b6d4-fce8f19d6f8a",
             "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a19ba2-8952-7a3f-8392-253a8f471883/main/1796368879339-xr5srbhs3h.jpg",
-            "sortOrder": 2,
+            "sortOrder": 3,
             "description": "",
             "isSelected": true,
             "blockId": null
           },
           {
-            "id": "01a23fed-d073-7538-9519-d939697ce256",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a19ba2-8952-7a3f-8392-253a8f471883/main/1796368879341-zzn4914ugi.jpg",
-            "sortOrder": 3,
+            "id": "01a23ffa-c1a1-72ff-acfb-2c464836d608",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a19ba2-8952-7a3f-8392-253a8f471883/main/1796369727395-j31bx0tbax.jpg",
+            "sortOrder": 4,
             "description": "",
             "isSelected": true,
             "blockId": null
