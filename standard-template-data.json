@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.12.0",
-    "generatedAt": "2026-12-04T07:26:03.366259306Z",
+    "version": "1.13.0",
+    "generatedAt": "2026-12-04T07:26:52.727794044Z",
     "templateType": "trip_l",
     "propertyId": "c24dca73-d61e-49e5-ad79-0ea6776817e4",
     "homepageId": "01a0a921-e4e8-7797-8923-67f4879d2476"
@@ -1051,7 +1051,7 @@
                     "id": "01a23fe1-6625-7604-b487-5a7c893ef86a",
                     "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a0a921-e4e8-7797-8923-67f4879d2476/index_hero/1796368065648-x1ea6fzezh.jpg",
                     "sortOrder": 0,
-                    "description": "",
+                    "description": "오션뷰",
                     "isSelected": true,
                     "blockId": null
                   },
@@ -1059,7 +1059,7 @@
                     "id": "01a23fe1-65ce-7a18-8945-c79a37f8e5e3",
                     "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a0a921-e4e8-7797-8923-67f4879d2476/index_hero/1796368065641-2bgi45q26a.jpg",
                     "sortOrder": 1,
-                    "description": "",
+                    "description": "선셋뷰",
                     "isSelected": true,
                     "blockId": null
                   },
@@ -1067,7 +1067,7 @@
                     "id": "01a23fe1-656a-7719-8a7b-574cc80a4d6a",
                     "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a0a921-e4e8-7797-8923-67f4879d2476/index_hero/1796368065640-e4eglxg5lq.jpg",
                     "sortOrder": 2,
-                    "description": "",
+                    "description": "감성펜션",
                     "isSelected": true,
                     "blockId": null
                   },
