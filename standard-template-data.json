@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.11.0",
-    "generatedAt": "2026-12-04T07:23:26.208202628Z",
+    "version": "1.12.0",
+    "generatedAt": "2026-12-04T07:26:03.366259306Z",
     "templateType": "trip_l",
     "propertyId": "c24dca73-d61e-49e5-ad79-0ea6776817e4",
     "homepageId": "01a0a921-e4e8-7797-8923-67f4879d2476"
@@ -1298,57 +1298,65 @@
                   "title": "다양한 즐거움이 있는 안식처",
                   "images": [
                     {
-                      "id": "01a0a922-0bf5-7831-b0ce-e54763ca9cd6",
-                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a0a921-e4e8-7797-8923-67f4879d2476/main_about/1789543968350-pu66q6iq7y.jpg",
+                      "id": "01a23ff2-1edc-7fc9-a089-c991f4eb6531",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a0a921-e4e8-7797-8923-67f4879d2476/main_about/1796369161430-dw6aro3sr5.jpg",
                       "sortOrder": 0,
-                      "description": "오션뷰",
+                      "description": "",
                       "isSelected": true,
                       "blockId": "9b73b7d1-ea2f-4373-918e-bfe90ccd45a6"
                     },
                     {
-                      "id": "01a0a922-0b31-77d2-9d6a-2985ff588a00",
-                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a0a921-e4e8-7797-8923-67f4879d2476/main_about/1789543968508-9c1ihexi6g.jpg",
+                      "id": "01a23ff2-1ddc-7905-8c6c-567a71af0236",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a0a921-e4e8-7797-8923-67f4879d2476/main_about/1796369161422-2cdpte94ak.jpg",
                       "sortOrder": 1,
-                      "description": "선셋뷰",
+                      "description": "",
                       "isSelected": true,
                       "blockId": "9b73b7d1-ea2f-4373-918e-bfe90ccd45a6"
                     },
                     {
-                      "id": "01a0a922-0c71-7d6d-af38-c274d8464be4",
-                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a0a921-e4e8-7797-8923-67f4879d2476/main_about/1789543968557-pgffmvrb2b.jpg",
+                      "id": "01a23ff2-1df1-7676-8514-242ee95afc6a",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a0a921-e4e8-7797-8923-67f4879d2476/main_about/1796369161430-c4qmgntwor.jpg",
                       "sortOrder": 2,
-                      "description": "감성펜션",
+                      "description": "",
                       "isSelected": true,
                       "blockId": "9b73b7d1-ea2f-4373-918e-bfe90ccd45a6"
                     },
                     {
-                      "id": "01a0a922-0c29-7ab4-a85e-cbc824ae099d",
-                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a0a921-e4e8-7797-8923-67f4879d2476/main_about/1789543968818-0gvrddny7y.jpg",
+                      "id": "01a23ff2-1e48-7821-a617-5cd28ef6f783",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a0a921-e4e8-7797-8923-67f4879d2476/main_about/1796369161432-fuhy2y96u3.jpg",
                       "sortOrder": 3,
                       "description": "",
                       "isSelected": true,
                       "blockId": "9b73b7d1-ea2f-4373-918e-bfe90ccd45a6"
                     },
                     {
-                      "id": "01a0a922-0bb0-7309-bcd2-8b6b862e3794",
-                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a0a921-e4e8-7797-8923-67f4879d2476/main_about/1789543968835-nqzqwnr17w.jpg",
+                      "id": "01a23ff2-1e46-77d3-bb30-f78d3f02164a",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a0a921-e4e8-7797-8923-67f4879d2476/main_about/1796369161431-8kdoxguvau.jpg",
                       "sortOrder": 4,
                       "description": "",
                       "isSelected": true,
                       "blockId": "9b73b7d1-ea2f-4373-918e-bfe90ccd45a6"
                     },
                     {
-                      "id": "01a0a922-0b39-72e5-a612-43501ecae37f",
-                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a0a921-e4e8-7797-8923-67f4879d2476/main_about/1789543968842-6f3r43zpoo.jpg",
+                      "id": "01a23ff2-1e4a-78ff-9295-5c6932cde31e",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a0a921-e4e8-7797-8923-67f4879d2476/main_about/1796369161427-ni3lyv5qzb.jpg",
                       "sortOrder": 5,
                       "description": "",
                       "isSelected": true,
                       "blockId": "9b73b7d1-ea2f-4373-918e-bfe90ccd45a6"
                     },
                     {
-                      "id": "01a0a922-0b41-7cd3-8265-0213b248058d",
-                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a0a921-e4e8-7797-8923-67f4879d2476/main_about/1789543968910-kw5l3jrej6.jpg",
+                      "id": "01a23ff2-1e49-7cf2-bf4f-9f81677aca32",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a0a921-e4e8-7797-8923-67f4879d2476/main_about/1796369161431-45kjsn3823.jpg",
                       "sortOrder": 6,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "9b73b7d1-ea2f-4373-918e-bfe90ccd45a6"
+                    },
+                    {
+                      "id": "01a23ff2-1e1d-76b9-bb2e-a8f37e9a2160",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a0a921-e4e8-7797-8923-67f4879d2476/main_about/1796369161432-lxb0tte958.jpg",
+                      "sortOrder": 7,
                       "description": "",
                       "isSelected": true,
                       "blockId": "9b73b7d1-ea2f-4373-918e-bfe90ccd45a6"
