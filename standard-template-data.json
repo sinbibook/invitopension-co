@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.14.0",
-    "generatedAt": "2026-12-04T07:27:21.546750199Z",
+    "version": "1.15.0",
+    "generatedAt": "2026-12-04T07:28:52.185804377Z",
     "templateType": "trip_l",
     "propertyId": "c24dca73-d61e-49e5-ad79-0ea6776817e4",
     "homepageId": "01a0a921-e4e8-7797-8923-67f4879d2476"
@@ -1447,8 +1447,8 @@
                 "title": "이용안내",
                 "images": [
                   {
-                    "id": "01a0a922-0b50-71e0-b350-06237c5d672b",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a0a921-e4e8-7797-8923-67f4879d2476/reservation_hero/1789543969053-99pwvljt2f.jpg",
+                    "id": "01a23ff4-b1d2-707b-8b83-7141fd44de11",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a0a921-e4e8-7797-8923-67f4879d2476/reservation_hero/1796369330393-g8ksh897v5.jpg",
                     "sortOrder": 0,
                     "description": "",
                     "isSelected": true,
@@ -1585,8 +1585,8 @@
                 "title": "",
                 "images": [
                   {
-                    "id": "01a0a922-0bd3-725c-b5aa-ef2c9a2e7e38",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a0a921-e4e8-7797-8923-67f4879d2476/layout_map_hero/1789543969738-71cicf09as.jpg",
+                    "id": "01a23ff4-b242-76bf-8a83-99b1a94203b4",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a0a921-e4e8-7797-8923-67f4879d2476/layout_map_hero/1796369330383-tjm0sblhc8.jpg",
                     "sortOrder": 0,
                     "description": "",
                     "isSelected": true,
